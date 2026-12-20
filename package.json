@@ -1,0 +1,14 @@
+{
+  "name": "nextjs-multi-tenant-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "next": "^16.0.0"
+  }
+}
